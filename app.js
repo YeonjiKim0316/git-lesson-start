@@ -1,18 +1,20 @@
 // 여기만 고쳐요: 따옴표 안의 글자를 내 내용으로 바꿔요.
 const profile = {
-  name: "○○○",
-  intro: "한 줄 소개를 여기에 써요.",
+  name: "길동",
+  intro: "천천히, 꾸준히 배우는 중이에요.",
   likes: [
-    "첫 번째",
-    "두 번째",
+    "산책",
+    "커피",
   ],
   learned: [
     "Markdown으로 글 꾸미기",
+    "브랜치 나누기",
+    "Pull Request 보내기",
   ],
   works: [
-    { name: "이 포트폴리오", link: "https://github.com/내아이디/github-lesson" },
+    { name: "이 포트폴리오", link: "https://github.com/octocat/github-lesson" },
   ],
-  github: "https://github.com/내아이디",
+  github: "https://github.com/octocat",
 };
 
 // 여기부터는 그대로 둬요: 위 내용을 화면에 넣어요.
