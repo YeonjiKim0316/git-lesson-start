@@ -1,0 +1,17 @@
+/* 여기만 고쳐요: 색 이름이나 색 번호를 바꿔요. */
+:root {
+  --main-color: #1d6b45;
+  --point-color: #f2c230;
+}
+
+/* 여기부터는 그대로 둬요. */
+* { box-sizing: border-box; }
+body { max-width: 720px; margin: 0 auto; padding: 16px; font-family: system-ui, "Malgun Gothic", sans-serif; color: #1f2a24; background: #f7faf5; }
+header { padding: 24px 0; border-bottom: 6px solid var(--point-color); }
+h1 { margin: 16px 0 8px; color: var(--main-color); }
+section { margin: 16px 0; padding: 16px; background: #fff; border-radius: 8px; }
+h2 { margin-top: 0; font-size: 1.1rem; }
+button, footer a { display: inline-block; padding: 10px 16px; font: inherit; color: #fff; background: var(--main-color); border: 0; border-radius: 6px; text-decoration: none; cursor: pointer; }
+body.dark { color: #eef4ef; background: #18211c; }
+body.dark section { background: #26332b; }
+body.dark h1 { color: var(--point-color); }
