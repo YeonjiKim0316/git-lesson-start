@@ -10,7 +10,7 @@ const profile = {
     "Markdown으로 글 꾸미기",
   ],
   works: [
-    "이 포트폴리오",
+    { name: "이 포트폴리오", link: "https://github.com/내아이디/github-lesson" },
   ],
   github: "https://github.com/내아이디",
 };
@@ -25,14 +25,27 @@ function fillList(selector, items) {
   }
 }
 
+function fillLinks(selector, items) {
+  const list = document.querySelector(selector);
+  for (const item of items) {
+    const row = document.createElement("li");
+    const link = document.createElement("a");
+    link.textContent = item.name;
+    link.href = item.link;
+    row.append(link);
+    list.append(row);
+  }
+}
+
 if (typeof document !== "undefined") {
   document.title = `${profile.name}의 포트폴리오`;
   document.querySelector("#name").textContent = profile.name;
   document.querySelector("#intro").textContent = profile.intro;
+  document.querySelector("#photo").src = `${profile.github}.png?size=160`;
   document.querySelector("#github").href = profile.github;
   fillList("#likes", profile.likes);
   fillList("#learned", profile.learned);
-  fillList("#works", profile.works);
+  fillLinks("#works", profile.works);
   document.querySelector("#theme").addEventListener("click", () => {
     document.body.classList.toggle("dark");
   });
