@@ -2,9 +2,5 @@
 .DS_Store
 Thumbs.db
 
-# 비밀 정보: 절대 커밋하지 않기
-.env
-*.key
-
 # 편집기 설정
 .vscode/
